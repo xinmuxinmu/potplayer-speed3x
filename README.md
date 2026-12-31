@@ -1,6 +1,6 @@
 # potplayer-speed3x
 
-为 Windows 上的 PotPlayer 提供长按方向键倍速播放。独立开发，使用 MIT 许可证。
+为 Windows 上的 PotPlayer 提供长按方向键倍速播放。可以类似b站长按右键加速，使用 MIT 许可证。
 
 ## 下载与安装
 
